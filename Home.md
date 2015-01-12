@@ -9,13 +9,13 @@ IP privadas (reservada): Es lo que usamos en nuestra red de área local (LAN), s
 
 Las IP públicas y privadas no son diferentes en sí mismas, como tampoco lo son las IP fijas y dinámicas. Tienen una forma y una función muy parecidas pero se utilizan en casos distintos.
 
-IP Pública
+**IP Pública**
 
 Es la que tiene asignada cualquier equipo o dispositivo conectado de forma directa a Internet. Algunos ejemplos son: los servidores que alojan sitios web como Google, los router o modems que dan a acceso a Internet, otros elementos de hardware que forman parte de su infraestructura, etc.
 
 Las IP públicas son siempre únicas. No se pueden repetir. Dos equipos con IP de ese tipo pueden conectarse directamente entre sí. Por ejemplo, tu router con un servidor web. O dos servidores web entre sí.
 
-IP Privada
+**IP Privada**
 
 Se utiliza para identificar equipos o dispositivos dentro de una red doméstica o privada. En general, en redes que no sean la propia Internet y utilicen su mismo protocolo (el mismo "idioma" de comunicación).
 
@@ -30,6 +30,9 @@ De 10.0.0.0 a 10.255.255.255
 192.168.0.0 a 192.168.255.255
 
 169.254.0.0 a 169.254.255.255
+
+
+![google](http://grabilla.com/0510c-df289dce-3e1f-430b-8c69-7f8af77550a2.png)
 
 ### 2.- ¿QUÉ ES FQDN?
 
